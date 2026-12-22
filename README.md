@@ -8,6 +8,7 @@ full-text search and published to GitHub Pages.
 ## Layout
 
     kb/                     the knowledge base.  Markdown is the source of truth
+    data/                   data files that a document describes, not rendered
     report/render.py        the static site generator.  Python 3, no dependencies
     report/publish.json     which areas are published
     public/                 build output, not committed
